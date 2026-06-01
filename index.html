@@ -1,445 +1,219 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UPTD SMP Negeri 2 Jabung - Portal Kelulusan Resmi 2026</title>
-  
-  <!-- Tailwind CSS Play CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,750;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Canvas Confetti Library -->
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-
-  <style>
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    .font-serif {
-      font-family: 'Playfair Display', serif;
-    }
-    /* Efek Kaca Transparan Mewah (Light Glassmorphism) */
-    .glass-premium {
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.7);
-    }
-    /* Efek Gradasi Berkilau & Cerah */
-    .bg-gradient-mewah {
-      background: linear-gradient(135deg, #f0f7ff 0%, #f0fdf4 50%, #fffbeb 100%);
-    }
-    /* Bayangan Mewah untuk Kedalaman Visual */
-    .shadow-luxury {
-      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08), 
-                  0 0 40px rgba(59, 130, 246, 0.03);
-    }
-    .shadow-emerald-glow {
-      box-shadow: 0 10px 30px -5px rgba(16, 185, 129, 0.25);
-    }
-  </style>
-</head>
-<body class="bg-gradient-mewah min-h-screen text-slate-800 flex flex-col justify-between overflow-x-hidden relative selection:bg-blue-600 selection:text-white">
-
-  <!-- ================= ORNAMEN LATAR BELAKANG MEWAH BERWARNA CERAH ================= -->
-  <div class="absolute top-[-10%] right-[-10%] w-[50vw] h-[50vw] bg-blue-200/20 rounded-full blur-[120px] pointer-events-none"></div>
-  <div class="absolute bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-emerald-100/20 rounded-full blur-[120px] pointer-events-none"></div>
-  <div class="absolute top-[35%] left-[25%] w-[350px] h-[350px] bg-amber-100/15 rounded-full blur-[100px] pointer-events-none"></div>
-
-  <!-- ================= HEADER PREMIUM TANPA LOGO (BERSIH & ELEGAN) ================= -->
-  <header class="w-full py-5 px-6 md:px-12 flex items-center justify-between border-b border-white/80 bg-white/40 backdrop-blur-md sticky top-0 z-40 shadow-sm">
-    <div class="flex items-center mx-auto md:mx-0">
-      <div class="text-center md:text-left">
-        <!-- Kalimat Instansi Pemerintah Daerah Lampung Timur -->
-        <span class="block text-[8px] md:text-xs font-bold text-slate-500 tracking-wider uppercase leading-none mb-1.5">
-          PEMERINTAH KABUPATEN LAMPUNG TIMUR
-        </span>
-        <h1 class="text-base md:text-2xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 via-blue-950 to-indigo-950 bg-clip-text text-transparent leading-none">
-          UPTD SMP NEGERI 2 JABUNG
-        </h1>
-        <p class="text-[9px] md:text-xs text-amber-600 font-extrabold tracking-widest uppercase mt-1.5 leading-none">
-          Kecamatan Jabung • Terakreditasi B
-        </p>
-      </div>
-    </div>
-  </header>
-
-  <!-- ================= AREA KONTEN UTAMA ================= -->
-  <main class="flex-grow flex items-center justify-center px-4 py-12 relative z-10">
-    
-    <!-- ---------------- SCENE 1: PORTAL LOGIN ---------------- -->
-    <section id="login-screen" class="w-full max-w-lg mx-auto transition-all duration-700 transform scale-100 opacity-100">
-      
-      <div class="glass-premium rounded-[32px] p-6 md:p-10 shadow-luxury relative overflow-hidden border border-white">
-        
-        <!-- Ornamen Lingkaran Gradasi Lembut di Pojok Kartu -->
-        <div class="absolute -right-20 -top-20 w-44 h-44 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-full opacity-10"></div>
-        <div class="absolute -left-20 -bottom-20 w-44 h-44 bg-gradient-to-tr from-amber-400 to-yellow-500 rounded-full opacity-15"></div>
-
-        <!-- Garis Atas Tebal Gradasi Premium -->
-        <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-blue-600 via-amber-500 to-emerald-500"></div>
-
-        <!-- Bagian Judul Form -->
-        <div class="text-center mb-8 relative">
-          <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-yellow-500 text-slate-950 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-amber-500/20 transform hover:rotate-6 transition-all duration-300">
-            <i class="fa-solid fa-key text-2xl"></i>
-          </div>
-          <h3 class="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">Portal Kelulusan Murid</h3>
-          <p class="text-xs text-slate-500 mt-1">Gunakan NISN Resmi untuk memeriksa status kelulusan Anda.</p>
-        </div>
-
-        <!-- Form Login Mandiri -->
-        <form id="login-form" onsubmit="handleLogin(event)" class="space-y-6 relative">
-          
-          <!-- Input Username -->
-          <div class="space-y-2">
-            <label for="username" class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider pl-1 flex items-center gap-1.5">
-              <i class="fa-solid fa-user-tag text-blue-600"></i> Username (NISN)
-            </label>
-            <div class="relative group">
-              <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400 group-focus-within:text-blue-600 transition-colors">
-                <i class="fa-solid fa-id-card"></i>
-              </span>
-              <input 
-                type="text" 
-                id="username" 
-                name="username"
-                required
-                autocomplete="username"
-                placeholder="Masukkan nomor NISN Anda" 
-                class="w-full bg-slate-50 border-2 border-slate-200/80 focus:border-blue-500 focus:bg-white rounded-2xl py-4 pl-11 pr-4 text-sm font-semibold text-slate-800 placeholder-slate-400 transition-all outline-none shadow-inner"
-              >
-            </div>
-          </div>
-
-          <!-- Input Password -->
-          <div class="space-y-2">
-            <label for="password" class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider pl-1 flex items-center gap-1.5">
-              <i class="fa-solid fa-lock text-blue-600"></i> Password (NISN)
-            </label>
-            <div class="relative group">
-              <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400 group-focus-within:text-blue-600 transition-colors">
-                <i class="fa-solid fa-key"></i>
-              </span>
-              <input 
-                type="password" 
-                id="password" 
-                name="password"
-                required
-                autocomplete="current-password"
-                placeholder="Masukkan kembali NISN yang sama" 
-                class="w-full bg-slate-50 border-2 border-slate-200/80 focus:border-blue-500 focus:bg-white rounded-2xl py-4 pl-11 pr-4 text-sm font-semibold text-slate-800 placeholder-slate-400 transition-all outline-none shadow-inner"
-              >
-            </div>
-          </div>
-
-          <!-- Alert Error Gagal Verifikasi -->
-          <div id="login-error" class="hidden bg-red-50 border border-red-200 rounded-2xl p-4 text-xs text-red-700 flex items-start gap-3 shadow-sm animate-pulse">
-            <i class="fa-solid fa-circle-exclamation mt-0.5 text-red-500 text-sm"></i>
-            <div>
-              <span class="font-extrabold">Data Tidak Cocok!</span> Kombinasi Username dan Password salah. Pastikan Anda memasukkan nomor NISN yang sama persis dan terdaftar di sekolah.
-            </div>
-          </div>
-
-          <!-- Tombol Login Premium -->
-          <button 
-            type="submit" 
-            class="w-full bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 hover:from-blue-500 hover:to-blue-650 text-white font-extrabold py-4 px-4 rounded-2xl transition-all shadow-lg hover:shadow-blue-500/20 flex items-center justify-center gap-2.5 transform active:scale-[0.98] text-sm tracking-wide uppercase"
-          >
-            <span>Login</span>
-            <i class="fa-solid fa-circle-chevron-right text-base"></i>
-          </button>
-        </form>
-
-        <p class="text-[10px] text-center text-slate-400 mt-6 leading-relaxed">
-          Gunakan NISN resmi dari Rapor atau tanyakan kepada wali kelas jika Anda mengalami kendala data.
-        </p>
-      </div>
-
-    </section>
-
-    <!-- ---------------- SCENE 2: LEMBAR HASIL KELULUSAN ---------------- -->
-    <section id="result-screen" class="hidden w-full max-w-2xl mx-auto transition-all duration-700 transform scale-95 opacity-0">
-      
-      <!-- Tombol Kembali -->
-      <button onclick="logout()" class="mb-5 text-xs font-bold text-slate-600 hover:text-blue-600 transition-all flex items-center gap-2 bg-white/70 hover:bg-white px-4 py-2.5 rounded-2xl border border-slate-200/60 shadow-sm backdrop-blur-md">
-        <i class="fa-solid fa-arrow-left"></i> Kembali ke Portal Login
-      </button>
-
-      <!-- Sertifikat Lembar Kelulusan Mewah -->
-      <div class="bg-white border-4 border-double border-amber-400/60 rounded-[36px] shadow-luxury overflow-hidden relative p-1">
-        
-        <!-- Ornamen Sudut Emas Khas Sertifikat Resmi -->
-        <div class="absolute top-4 left-4 w-12 h-12 border-t-4 border-l-4 border-amber-400 rounded-tl-lg opacity-40 pointer-events-none"></div>
-        <div class="absolute top-4 right-4 w-12 h-12 border-t-4 border-r-4 border-amber-400 rounded-tr-lg opacity-40 pointer-events-none"></div>
-        <div class="absolute bottom-4 left-4 w-12 h-12 border-b-4 border-l-4 border-amber-400 rounded-bl-lg opacity-40 pointer-events-none"></div>
-        <div class="absolute bottom-4 right-4 w-12 h-12 border-b-4 border-r-4 border-amber-400 rounded-br-lg opacity-40 pointer-events-none"></div>
-
-        <div class="bg-gradient-to-b from-white via-amber-50/10 to-emerald-50/10 rounded-[30px] p-6 md:p-10">
-          
-          <!-- Kop Surat Kelulusan -->
-          <div class="text-center pb-6 border-b-2 border-slate-100">
-            <h4 class="text-blue-600 font-extrabold text-xs tracking-widest uppercase mb-1.5">Surat Keputusan Kelulusan</h4>
-            <h3 class="font-serif text-2xl md:text-3xl font-black text-slate-900 tracking-tight leading-none mb-1">UPTD SMP NEGERI 2 JABUNG</h3>
-            <p class="text-[10px] md:text-xs text-slate-500 font-semibold uppercase tracking-wider">Tahun Pelajaran 2025 / 2026</p>
-          </div>
-
-          <!-- Rincian Profil Murid Terpilih -->
-          <div class="my-8 p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm space-y-4 text-xs md:text-sm text-slate-800">
-            <div class="grid grid-cols-3 gap-2 border-b border-slate-100 pb-3">
-              <span class="text-slate-400 uppercase tracking-wider font-extrabold text-[10px] md:text-[11px] flex items-center gap-1.5"><i class="fa-solid fa-circle-user text-blue-500"></i> Nama Murid</span>
-              <span class="col-span-2 text-slate-950 font-extrabold text-sm md:text-lg tracking-tight" id="student-name">-</span>
-            </div>
-            <div class="grid grid-cols-3 gap-2 border-b border-slate-100 pb-3">
-              <span class="text-slate-400 uppercase tracking-wider font-extrabold text-[10px] md:text-[11px] flex items-center gap-1.5"><i class="fa-solid fa-graduation-cap text-blue-500"></i> No. Peserta</span>
-              <span class="col-span-2 text-slate-900 font-mono font-bold" id="student-no">-</span>
-            </div>
-            <div class="grid grid-cols-3 gap-2 border-b border-slate-100 pb-3">
-              <span class="text-slate-400 uppercase tracking-wider font-extrabold text-[10px] md:text-[11px] flex items-center gap-1.5"><i class="fa-solid fa-id-card text-blue-500"></i> NIS / NISN</span>
-              <span class="col-span-2 text-slate-900 font-mono font-bold" id="student-nis-nisn">-</span>
-            </div>
-            <div class="grid grid-cols-3 gap-2 border-b border-slate-100 pb-3">
-              <span class="text-slate-400 uppercase tracking-wider font-extrabold text-[10px] md:text-[11px] flex items-center gap-1.5"><i class="fa-solid fa-map-location-dot text-blue-500"></i> TTL</span>
-              <span class="col-span-2 text-slate-900 font-bold" id="student-ttl">-</span>
-            </div>
-            <div class="grid grid-cols-3 gap-2">
-              <span class="text-slate-400 uppercase tracking-wider font-extrabold text-[10px] md:text-[11px] flex items-center gap-1.5"><i class="fa-solid fa-users text-blue-500"></i> Orang Tua</span>
-              <span class="col-span-2 text-slate-900 font-bold" id="student-ortu">-</span>
-            </div>
-          </div>
-
-          <!-- Keputusan Status Kelulusan (Megah Berwarna Hijau) -->
-          <div class="my-8 p-6 rounded-3xl border-2 border-emerald-400/40 bg-gradient-to-br from-emerald-500/10 via-emerald-500/5 to-transparent text-center relative overflow-hidden shadow-emerald-glow">
-            
-            <div class="absolute -right-8 -bottom-8 w-24 h-24 bg-emerald-500/10 rounded-full blur-md"></div>
-            
-            <div class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-teal-500 text-white rounded-full flex items-center justify-center mx-auto mb-3 shadow-md relative">
-              <i class="fa-solid fa-award text-2xl animate-pulse"></i>
-            </div>
-            
-            <!-- KALIMAT KEPUTUSAN PLENO DINAMIS KEPALA SEKOLAH & GTK -->
-            <span class="text-xs md:text-sm font-semibold text-slate-700 block mb-2 leading-relaxed max-w-lg mx-auto" id="decision-statement-text">
-              berdasarkan keputusan rapat pleno Kepala sekolah dan GTK, murid dinyatakan:
-            </span>
-            <h2 class="text-5xl md:text-6xl font-serif font-black text-emerald-600 mt-2 tracking-widest uppercase select-none drop-shadow">
-              L U L U S
-            </h2>
-          </div>
-
-          <!-- KETERANGAN RESMI INSTRUKSI (PEMBERITAHUAN UTAMA) -->
-          <div class="mt-8 p-5 rounded-3xl bg-amber-50/50 border-2 border-amber-200 text-xs md:text-sm text-slate-700 leading-relaxed space-y-4">
-            <div class="flex items-center gap-2 text-amber-800 font-extrabold uppercase tracking-wider border-b border-amber-200 pb-3 text-[11px] md:text-xs">
-              <i class="fa-solid fa-circle-exclamation text-base animate-bounce text-amber-600"></i>
-              <h4>PENTING: INFORMASI PENGAMBILAN BERKAS</h4>
-            </div>
-            <p class="text-slate-600">
-              Diberitahukan kepada seluruh murid kelas IX UPTD SMP Negeri 2 Jabung yang dinyatakan lulus:
-            </p>
-            <div class="font-semibold text-slate-800 bg-white p-4 border border-slate-200/60 rounded-2xl leading-relaxed shadow-sm">
-              Pengambilan dokumen fisik kelulusan resmi berupa <strong class="text-blue-600">Surat Keterangan Lulus (SKL), Transkrip Nilai, Ijazah Asli, dan Surat Keterangan Peringkat Paralel</strong> untuk keperluan pendaftaran ke jenjang <strong class="text-blue-600">SMA / SMK</strong> saat ini <strong class="text-amber-800">masih menunggu informasi resmi lebih lanjut</strong> dari pihak sekolah. Mohon pantau grup koordinasi resmi angkatan secara berkala.
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-  <!-- ================= FOOTER BERSIH & FORMAL ================= -->
-  <footer class="w-full border-t border-slate-200/60 bg-white/50 backdrop-blur-md py-4 px-6 text-center text-[10px] md:text-xs text-slate-500 z-10 shadow-sm">
-    <p>© 2026 UPTD SMP Negeri 2 Jabung. Seluruh hak cipta dilindungi undang-undang.</p>
-  </footer>
-
-  <!-- Toast Notifikasi Ringan -->
-  <div id="toast-message" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 bg-slate-900 border border-slate-800 text-slate-100 px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-2.5 text-xs transition-all duration-300 opacity-0 transform translate-y-[-20px] pointer-events-none">
-    <i class="fa-solid fa-circle-check text-emerald-400"></i>
-    <span id="toast-text">Notifikasi</span>
-  </div>
-
-  <!-- ================= ENGINE CODE & DATABASE ================= -->
-  <script>
-    // --- 50 DATA MURID KELAS IX SESUAI DENGAN FILE DATA KELULUSAN PDF ---
-    const studentList = [
-      { id: 1, nama: "ADITYA RASYA PRATAMA", jk: "L", noPeserta: "08-574-001", nis: "775", nisn: "0119253836", tempatLahir: "Metro", tanggalLahir: "05 Oktober 2011", ortu: "Suyitno" },
-      { id: 2, nama: "AIS FAIZAH", jk: "P", noPeserta: "08-574-002", nis: "940", nisn: "0113296662", tempatLahir: "Gunung Kerung", tanggalLahir: "01 Februari 2011", ortu: "Sumardi" },
-      { id: 3, nama: "ALDI DWI SAPUTRA", jk: "L", noPeserta: "08-574-003", nis: "777", nisn: "0104346953", tempatLahir: "Pematang Tahalo", tanggalLahir: "20 Juli 2010", ortu: "Wakidi" },
-      { id: 4, nama: "ALFINA ZAHRA", jk: "P", noPeserta: "08-574-004", nis: "941", nisn: "0119278484", tempatLahir: "Gunung Kerung", tanggalLahir: "05 Mei 2011", ortu: "Muhamad Ajir Ismail" },
-      { id: 5, nama: "AMAT HADI KOMAR", jk: "L", noPeserta: "08-574-005", nis: "776", nisn: "0108565877", tempatLahir: "Jabung", tanggalLahir: "25 Maret 2011", ortu: "Ismail" },
-      { id: 6, nama: "AZIHRA WEBIANA ANGGRAINI", jk: "P", noPeserta: "08-574-006", nis: "778", nisn: "0118689025", tempatLahir: "Pematang Tahalo", tanggalLahir: "18 Oktober 2011", ortu: "Suwandi" },
-      { id: 7, nama: "BIMA SANTOSA", jk: "L", noPeserta: "08-574-007", nis: "779", nisn: "0114687246", tempatLahir: "Pelindung Jaya", tanggalLahir: "06 Januari 2011", ortu: "Joko Wiyono" },
-      { id: 8, nama: "BUNGA CALIA", jk: "P", noPeserta: "08-574-008", nis: "780", nisn: "0119912716", tempatLahir: "Pematang Tahalo", tanggalLahir: "24 Juni 2011", ortu: "Aspik" },
-      { id: 9, nama: "DENNY FIRMANSYAH", jk: "L", noPeserta: "08-574-009", nis: "781", nisn: "0118394216", tempatLahir: "Pematang Tahalo", tanggalLahir: "27 Juli 2011", ortu: "Sumijan" },
-      { id: 10, nama: "FAHRI NUR AKBAR", jk: "L", noPeserta: "08-574-010", nis: "782", nisn: "0103896459", tempatLahir: "Pematang Tahalo", tanggalLahir: "04 Juli 2010", ortu: "Wiranto" },
-      { id: 11, nama: "GEA FRESHKIA SUHERLAN", jk: "P", noPeserta: "08-574-011", nis: "783", nisn: "0114902692", tempatLahir: "Pematang Tahalo", tanggalLahir: "30 Juli 2011", ortu: "Alan Suherlan" },
-      { id: 12, nama: "JONI IRAWAN", jk: "L", noPeserta: "08-574-012", nis: "784", nisn: "0116635044", tempatLahir: "Jabung", tanggalLahir: "13 Juli 2011", ortu: "Mk. Rujungan Senin" },
-      { id: 13, nama: "KESYA VALEN MAURINA", jk: "P", noPeserta: "08-574-013", nis: "942", nisn: "0112272324", tempatLahir: "Pematang Tahalo", tanggalLahir: "14 Februari 2011", ortu: "Suyadi" },
-      { id: 14, nama: "KHEZA MARSHELA", jk: "P", noPeserta: "08-574-014", nis: "785", nisn: "0107850619", tempatLahir: "Pematang Tahalo", tanggalLahir: "29 Desember 2010", ortu: "Mardiono" },
-      { id: 15, nama: "LIDIA ISTIANTI", jk: "P", noPeserta: "08-574-015", nis: "786", nisn: "0113883675", tempatLahir: "Pematang Tahalo", tanggalLahir: "23 Mei 2011", ortu: "Saimin" },
-      { id: 16, nama: "MEILA NOVITASARI", jk: "P", noPeserta: "08-574-016", nis: "795", nisn: "0113418483", tempatLahir: "Pematang Tahalo", tanggalLahir: "12 Maret 2011", ortu: "Sugiyanto" },
-      { id: 17, nama: "NAZRIL ILHAM", jk: "L", noPeserta: "08-574-017", nis: "787", nisn: "0104101828", tempatLahir: "Pematang Tahalo", tanggalLahir: "03 Mei 2010", ortu: "Tursiman" },
-      { id: 18, nama: "NOVA SOFIAN", jk: "L", noPeserta: "08-574-018", nis: "788", nisn: "0103724046", tempatLahir: "Jabung", tanggalLahir: "30 November 2010", ortu: "Mk Agung Nuh" },
-      { id: 19, nama: "NOVAL IRHAMSAH", jk: "L", noPeserta: "08-574-019", nis: "789", nisn: "0115902430", tempatLahir: "Pematang Tahalo", tanggalLahir: "18 Januari 2011", ortu: "Syamto" },
-      { id: 20, nama: "REHAN PUTRA RAMADAN", jk: "L", noPeserta: "08-574-020", nis: "790", nisn: "0111049705", tempatLahir: "Pematang Tahalo", tanggalLahir: "05 Agustus 2011", ortu: "Toni" },
-      { id: 21, nama: "SAMUEL CHRISTIAN DIAN SAPUTRA", jk: "L", noPeserta: "08-574-021", nis: "791", nisn: "0104972735", tempatLahir: "Prabumulih", tanggalLahir: "02 Juli 2010", ortu: "Tuhu Firmanto" },
-      { id: 22, nama: "SEKAR AULIA", jk: "P", noPeserta: "08-574-022", nis: "943", nisn: "0113475555", tempatLahir: "Lampung Timur", tanggalLahir: "13 April 2011", ortu: "Turamto" },
-      { id: 23, nama: "SELVIANA DEWI", jk: "P", noPeserta: "08-574-023", nis: "792", nisn: "0104087885", tempatLahir: "Negara Batin", tanggalLahir: "27 Desember 2010", ortu: "Sopandi" },
-      { id: 24, nama: "TRINASIFATUL MUJAYANAH", jk: "P", noPeserta: "08-574-024", nis: "793", nisn: "0107939309", tempatLahir: "Pematang Tahalo", tanggalLahir: "26 Juli 2010", ortu: "Suripto" },
-      { id: 25, nama: "WAYAN JIHAN RAHMAWATI", jk: "P", noPeserta: "08-574-025", nis: "794", nisn: "0116770999", tempatLahir: "Pematang Tahalo", tanggalLahir: "26 Juli 2011", ortu: "Komang Darte" },
-      { id: 26, nama: "ALFIAN BAYU SAMUDRA", jk: "L", noPeserta: "08-574-026", nis: "796", nisn: "0102151640", tempatLahir: "Pematang Tahalo", tanggalLahir: "11 November 2010", ortu: "Gatot Subroto" },
-      { id: 27, nama: "BONAR CHRISTIAN SITORUS PANE", jk: "L", noPeserta: "08-574-027", nis: "797", nisn: "0114228003", tempatLahir: "Pelindung Jaya", tanggalLahir: "01 Mei 2011", ortu: "Umar Pane" },
-      { id: 28, nama: "CHEISYA ADELLIA", jk: "P", noPeserta: "08-574-028", nis: "798", nisn: "0108151395", tempatLahir: "Pematang Tahalo", tanggalLahir: "10 Desember 2010", ortu: "Sutikno" },
-      { id: 29, nama: "DARA FEBRIANI", jk: "P", noPeserta: "08-574-029", nis: "799", nisn: "0111193257", tempatLahir: "Pematang Tahalo", tanggalLahir: "15 Februari 2011", ortu: "Giyanto" },
-      { id: 30, nama: "DODY DARMAWAN", jk: "L", noPeserta: "08-574-030", nis: "800", nisn: "0108650738", tempatLahir: "Pematang Tahalo", tanggalLahir: "28 Januari 2010", ortu: "Suyoto" },
-      { id: 31, nama: "FAJAR ARIF SETIAWAN", jk: "L", noPeserta: "08-574-031", nis: "801", nisn: "0108716764", tempatLahir: "Pematang Tahalo", tanggalLahir: "11 Februari 2010", ortu: "Suparjan" },
-      { id: 32, font: "none", nama: "GALIH ILHAM SAPUTRA", jk: "L", noPeserta: "08-574-032", nis: "820", nisn: "0117026281", tempatLahir: "Itik Rendai", tanggalLahir: "12 Maret 2011", ortu: "Heriyanto" },
-      { id: 33, nama: "GUSTHA CAROLAN AL AHNAF", jk: "L", noPeserta: "08-574-033", nis: "802", nisn: "0104745889", tempatLahir: "Pematang Tahalo", tanggalLahir: "27 Juni 2010", ortu: "Kusnadi" },
-      { id: 34, nama: "HALENA ANGGRAINI", jk: "P", noPeserta: "08-574-034", nis: "803", nisn: "0101039846", tempatLahir: "Pematang Tahalo", tanggalLahir: "14 Juli 2010", ortu: "Wawan" },
-      { id: 35, nama: "HENDI SETIAWAN", jk: "L", noPeserta: "08-574-035", nis: "804", nisn: "0103667015", tempatLahir: "Pematang Tahalo", tanggalLahir: "22 Desember 2010", ortu: "Sukro" },
-      { id: 36, nama: "IMELDA ISTIQOMAH", jk: "P", noPeserta: "08-574-036", nis: "805", nisn: "0116366230", tempatLahir: "Pematang Tahalo", tanggalLahir: "14 Juni 2011", ortu: "Kadeni" },
-      { id: 37, nama: "LUNA NURJANAH", jk: "P", noPeserta: "08-574-037", nis: "802", nisn: "0105114877", tempatLahir: "Pematang Tahalo", tanggalLahir: "12 Juli 2010", ortu: "Tukiman" },
-      { id: 38, nama: "NILUH DEWI MARGARETA", jk: "P", noPeserta: "08-574-038", nis: "803", nisn: "0116531000", tempatLahir: "Pematang Tahalo", tanggalLahir: "09 Maret 2011", ortu: "Wayan Suparte" },
-      { id: 39, nama: "PANDU TRI ARI AJI", jk: "L", noPeserta: "08-574-039", nis: "804", nisn: "0107239405", tempatLahir: "Pematang Tahalo", tanggalLahir: "10 November 2010", ortu: "Suwarno" },
-      { id: 40, nama: "PAREL SAPUTRA", jk: "L", noPeserta: "08-574-040", nis: "805", nisn: "0097075011", tempatLahir: "Jabung", tanggalLahir: "11 September 2009", ortu: "Tulin Tam" },
-      { id: 41, nama: "RADIKA DWI RAMDANI", jk: "L", noPeserta: "08-574-041", nis: "810", nisn: "0119989922", tempatLahir: "Pematang Tahalo", tanggalLahir: "28 Agustus 2011", ortu: "Sutino" },
-      { id: 42, nama: "RAFAEL RANDYKA PRATAMA", jk: "L", noPeserta: "08-574-042", nis: "819", nisn: "0105931050", tempatLahir: "Sribhawono", tanggalLahir: "08 Oktober 2010", ortu: "Widodo" },
-      { id: 43, nama: "RANI WULANDARI PUTRI", jk: "P", noPeserta: "08-574-043", nis: "811", nisn: "0101256444", tempatLahir: "Pematang Tahalo", tanggalLahir: "16 Mei 2010", ortu: "Patah Priwiyanto" },
-      { id: 44, nama: "REHAN WIDODO", jk: "L", noPeserta: "08-574-044", nis: "812", nisn: "0118883553", tempatLahir: "Sopo Nyono", tanggalLahir: "06 Juni 2011", ortu: "Teguh Sarjono" },
-      { id: 45, nama: "REIHAN FEBRIANSYAH", jk: "L", noPeserta: "08-574-045", nis: "813", nisn: "0115585446", tempatLahir: "Pematang Tahalo", tanggalLahir: "03 Februari 2011", ortu: "Rokhim" },
-      { id: 46, nama: "REZA SAPUTRA", jk: "L", noPeserta: "08-574-046", nis: "814", nisn: "0109928091", tempatLahir: "Pematang Tahalo", tanggalLahir: "05 Desember 2010", ortu: "M. Badilah" },
-      { id: 47, nama: "RICKI PRATAMA", jk: "L", noPeserta: "08-574-047", nis: "815", nisn: "0116982982", tempatLahir: "Pematang Tahalo", tanggalLahir: "01 Agustus 2011", ortu: "Mamik" },
-      { id: 48, nama: "SAFIQUL AZAM HADITIYA", jk: "L", noPeserta: "08-574-048", nis: "816", nisn: "0104682128", tempatLahir: "Pematang Tahalo", tanggalLahir: "30 November 2010", ortu: "Agus Sutioso" },
-      { id: 49, nama: "SILVARA SEPTIANA", jk: "P", noPeserta: "08-574-049", nis: "817", nisn: "0114833374", tempatLahir: "Pematang Tahalo", tanggalLahir: "10 September 2011", ortu: "Rudiyanto" },
-      { id: 50, nama: "WAYAN ANDIKA", jk: "P", noPeserta: "08-574-050", nis: "818", nisn: "0101105438", tempatLahir: "Pematang Tahalo", tanggalLahir: "30 Desember 2010", ortu: "Nengah Setiawan" }
-    ];
-
-    // --- PROSES VALIDASI LOGIN ---
-    function handleLogin(event) {
-      event.preventDefault();
-      const usernameInput = document.getElementById('username').value.trim();
-      const passwordInput = document.getElementById('password').value.trim();
-      const errorAlert = document.getElementById('login-error');
-
-      // Ketentuan: Username dan password harus sama (yaitu nomor NISN)
-      if (usernameInput !== passwordInput) {
-        errorAlert.classList.remove('hidden');
-        triggerBounceEffect();
-        return;
-      }
-
-      // Mencari murid di data array lokal
-      const foundStudent = studentList.find(s => s.nisn === usernameInput);
-
-      if (foundStudent) {
-        errorAlert.classList.add('hidden');
-        renderStudentResult(foundStudent);
-      } else {
-        errorAlert.classList.remove('hidden');
-        triggerBounceEffect();
-      }
-    }
-
-    function triggerBounceEffect() {
-      const loginCard = document.getElementById('login-screen').firstElementChild;
-      loginCard.classList.add('animate-bounce');
-      setTimeout(() => loginCard.classList.remove('animate-bounce'), 500);
-    }
-
-    // --- RENDER SCREEN KELULUSAN MURID ---
-    function renderStudentResult(student) {
-      const loginScreen = document.getElementById('login-screen');
-      const resultScreen = document.getElementById('result-screen');
-
-      // Pasang detail murid pada elemen template
-      document.getElementById('student-name').innerText = student.nama;
-      document.getElementById('student-no').innerText = student.noPeserta;
-      document.getElementById('student-nis-nisn').innerText = `${student.nis} / ${student.nisn}`;
-      document.getElementById('student-ttl').innerText = `${student.tempatLahir}, ${student.tanggalLahir}`;
-      document.getElementById('student-ortu').innerText = student.ortu;
-
-      // Merubah kalimat keputusan rapat pleno Kepala sekolah dan GTK dinamis dengan nama murid
-      document.getElementById('decision-statement-text').innerHTML = `
-        berdasarkan keputusan rapat pleno Kepala sekolah dan GTK, <br>
-        <span class="text-slate-950 font-extrabold text-sm md:text-base uppercase tracking-tight bg-amber-100 px-2.5 py-0.5 rounded-md inline-block my-1.5 shadow-sm">${student.nama}</span> <br>
-        dinyatakan:
-      `;
-
-      // Transisi perpindahan halaman halus
-      loginScreen.classList.replace('scale-100', 'scale-95');
-      loginScreen.classList.replace('opacity-100', 'opacity-0');
-
-      setTimeout(() => {
-        loginScreen.classList.add('hidden');
-        resultScreen.classList.remove('hidden');
-        setTimeout(() => {
-          resultScreen.classList.replace('scale-95', 'scale-100');
-          resultScreen.classList.replace('opacity-0', 'opacity-100');
-          
-          // Luncurkan perayaan ledakan kembang api spektakuler
-          triggerSpectacularConfetti();
-        }, 50);
-      }, 500);
-    }
-
-    // --- PROSES KELUAR SESI ---
-    function logout() {
-      const loginScreen = document.getElementById('login-screen');
-      const resultScreen = document.getElementById('result-screen');
-
-      document.getElementById('username').value = "";
-      document.getElementById('password').value = "";
-
-      resultScreen.classList.replace('scale-100', 'scale-95');
-      resultScreen.classList.replace('opacity-100', 'opacity-0');
-
-      setTimeout(() => {
-        resultScreen.classList.add('hidden');
-        loginScreen.classList.remove('hidden');
-        setTimeout(() => {
-          loginScreen.classList.replace('scale-95', 'scale-100');
-          loginScreen.classList.replace('opacity-0', 'opacity-100');
-        }, 50);
-      }, 500);
-    }
-
-    // --- ANIMASI KEMBANG API SELEBRASI (CONFETTI FLURRY) ---
-    function triggerSpectacularConfetti() {
-      const duration = 4.5 * 1000; // Berlangsung selama 4,5 detik
-      const animationEnd = Date.now() + duration;
-
-      (function frame() {
-        // Luncurkan dari sisi kiri bawah
-        confetti({
-          particleCount: 6,
-          angle: 60,
-          spread: 55,
-          origin: { x: 0, y: 0.8 },
-          colors: ['#2563eb', '#10b981', '#f59e0b', '#ffffff']
-        });
-        // Luncurkan dari sisi kanan bawah
-        confetti({
-          particleCount: 6,
-          angle: 120,
-          spread: 55,
-          origin: { x: 1, y: 0.8 },
-          colors: ['#2563eb', '#10b981', '#f59e0b', '#ffffff']
-        });
-
-        if (Date.now() < animationEnd) {
-          requestAnimationFrame(frame);
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Kelulusan UPTD SMPN 2 Jabung - TP 2025/2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
         }
-      }());
-    }
-  </script>
+    </script>
+    <style>
+        /* Animasi floating lembut untuk background modern */
+        @keyframes float-slow {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+        .bg-glow-1 {
+            animation: float-slow 10s ease-in-out infinite;
+        }
+        .bg-glow-2 {
+            animation: float-slow 15s ease-in-out infinite;
+            animation-delay: 3s;
+        }
+        /* Style efek kaca premium */
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3), 0 0 40px rgba(245, 158, 11, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white min-h-screen flex flex-col justify-between overflow-x-hidden relative">
+
+    <!-- Ambient Glowing Orbs Background -->
+    <div class="absolute top-10 left-10 w-72 h-72 rounded-full bg-amber-500/10 blur-[100px] pointer-events-none bg-glow-1"></div>
+    <div class="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-blue-600/10 blur-[120px] pointer-events-none bg-glow-2"></div>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow flex items-center justify-center p-4 z-10 my-8 sm:my-12">
+        <div class="w-full max-w-2xl glass-panel rounded-3xl p-6 sm:p-10 text-center transition-all duration-300">
+            
+            <!-- School Identity Header -->
+            <div class="mb-6">
+                <p class="text-xs sm:text-sm font-semibold tracking-widest text-amber-500 uppercase mb-1">
+                    PEMERINTAH KABUPATEN LAMPUNG TIMUR
+                </p>
+                <h3 class="text-base sm:text-lg font-bold tracking-wide text-slate-200 uppercase mb-3">
+                    UPTD SMP NEGERI 2 JABUNG
+                </h3>
+                <div class="flex items-center justify-center gap-2 max-w-xs mx-auto">
+                    <div class="h-[1px] bg-gradient-to-r from-transparent to-amber-500/50 flex-grow"></div>
+                    <span class="text-[10px] text-amber-400 font-bold uppercase tracking-widest bg-amber-500/10 px-2.5 py-0.5 rounded-full border border-amber-500/20">AKREDITASI B</span>
+                    <div class="h-[1px] bg-gradient-to-l from-transparent to-amber-500/50 flex-grow"></div>
+                </div>
+            </div>
+
+            <!-- Graduation Cap Decorative Icon -->
+            <div class="mx-auto w-20 h-20 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center shadow-lg shadow-amber-500/10 mb-6 transform hover:rotate-3 transition duration-300">
+                <svg class="w-10 h-10 text-slate-950" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/>
+                    <path d="M19 12.18l-7 3.82-7-3.82V17l7 3.82 7-3.82v-4.82z"/>
+                </svg>
+            </div>
+
+            <!-- Main Title -->
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-100 tracking-tight leading-tight uppercase">
+                Pengumuman Kelulusan<br>Murid Kelas IX
+            </h1>
+            <p class="text-slate-400 text-xs sm:text-sm mt-2 font-medium tracking-wide">
+                Tahun Pelajaran 2025/2026
+            </p>
+
+            <!-- Divider -->
+            <div class="w-24 h-1 bg-gradient-to-r from-transparent via-amber-500 to-transparent mx-auto my-6 rounded-full"></div>
+
+            <!-- Countdown / Status Section -->
+            <div id="countdown-wrapper">
+                <!-- Info Target Tanggal -->
+                <div class="inline-flex items-center gap-2 bg-slate-950/60 px-4 py-2 rounded-full border border-slate-800 mb-6">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+                    </span>
+                    <span class="text-xs font-medium text-slate-300">
+                        Jadwal Rilis: Selasa, 2 Juni 2026 Pukul 22.00 WIB
+                    </span>
+                </div>
+
+                <!-- Countdown Digital Box -->
+                <div id="countdown-box" class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto mb-8">
+                    <!-- Days -->
+                    <div class="bg-slate-950/80 rounded-2xl p-3 sm:p-4 border border-slate-800/80 flex flex-col justify-center shadow-inner">
+                        <span id="days" class="text-2xl sm:text-4xl font-extrabold text-amber-500 tracking-tight">00</span>
+                        <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mt-1">Hari</span>
+                    </div>
+                    <!-- Hours -->
+                    <div class="bg-slate-950/80 rounded-2xl p-3 sm:p-4 border border-slate-800/80 flex flex-col justify-center shadow-inner">
+                        <span id="hours" class="text-2xl sm:text-4xl font-extrabold text-amber-500 tracking-tight">00</span>
+                        <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mt-1">Jam</span>
+                    </div>
+                    <!-- Minutes -->
+                    <div class="bg-slate-950/80 rounded-2xl p-3 sm:p-4 border border-slate-800/80 flex flex-col justify-center shadow-inner">
+                        <span id="minutes" class="text-2xl sm:text-4xl font-extrabold text-amber-500 tracking-tight">00</span>
+                        <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mt-1">Menit</span>
+                    </div>
+                    <!-- Seconds -->
+                    <div class="bg-slate-950/80 rounded-2xl p-3 sm:p-4 border border-slate-800/80 flex flex-col justify-center shadow-inner">
+                        <span id="seconds" class="text-2xl sm:text-4xl font-extrabold text-amber-500 tracking-tight">00</span>
+                        <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mt-1">Detik</span>
+                    </div>
+                </div>
+
+                <!-- Info Alert -->
+                <div class="bg-amber-950/20 border border-amber-500/20 rounded-2xl p-4 max-w-md mx-auto">
+                    <p class="text-xs text-amber-300 leading-relaxed font-medium">
+                        💡 <strong>Informasi:</strong> Saat hitung mundur selesai, halaman ini akan otomatis memuat ulang (*auto-refresh*) untuk memunculkan portal login kelulusan Anda.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-6 px-4 z-10 border-t border-slate-900 bg-slate-950/60">
+        <p class="text-xs text-slate-500 tracking-wider">
+            &copy; 2026 UPTD SMP Negeri 2 Jabung. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Countdown Logic & Safety Guard -->
+    <script>
+        // Target Waktu Kelulusan: Selasa, 2 Juni 2026 pukul 22:00:00 WIB (Sesuai waktu server local)
+        const targetDateString = "2026-06-02T22:00:00+07:00";
+        const targetDate = new Date(targetDateString).getTime();
+
+        const daysEl = document.getElementById("days");
+        const hoursEl = document.getElementById("hours");
+        const minutesEl = document.getElementById("minutes");
+        const secondsEl = document.getElementById("seconds");
+        const countdownWrapper = document.getElementById("countdown-wrapper");
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            // KONDISI JIKA WAKTU SUDAH LEWAT ATAU JIKA ANDA BELUM SEMPAT GANTI KODE (Tidur/Lupa)
+            if (distance <= 0) {
+                // Tampilkan pesan "Memproses Data" yang ramah & sangat profesional
+                countdownWrapper.innerHTML = `
+                    <div class="flex flex-col items-center justify-center p-6 bg-slate-950/80 border border-amber-500/30 rounded-2xl max-w-md mx-auto shadow-inner">
+                        <div class="flex items-center gap-3 mb-4">
+                            <svg class="animate-spin h-6 w-6 text-amber-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                            <span class="text-sm sm:text-base font-bold text-amber-400 animate-pulse uppercase tracking-wider">
+                                Memproses Data Kelulusan...
+                            </span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                            Waktu pengumuman telah tiba. Sistem sedang menyinkronkan data dengan server sekolah. Halaman akan terbuka otomatis sesaat lagi.
+                        </p>
+                        <span class="text-[10px] text-slate-500 italic font-mono bg-slate-900 px-3 py-1 rounded-full border border-slate-800">
+                            Sinkronisasi otomatis (Tiap 15 Detik)
+                        </span>
+                    </div>
+                `;
+
+                // EKSEKUSI REFRESH AMAN (Hanya dipanggil setiap 15 detik sekali agar browser murid tidak crash/hang)
+                setTimeout(function() {
+                    window.location.reload();
+                }, 15000); 
+
+                return false;
+            }
+
+            // PERHITUNGAN WAKTU NORMAL (Jika belum tiba jam 22.00)
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Menampilkan dengan format dua digit (01, 02, dst)
+            daysEl.textContent = days < 10 ? "0" + days : days;
+            hoursEl.textContent = hours < 10 ? "0" + hours : hours;
+            minutesEl.textContent = minutes < 10 ? "0" + minutes : minutes;
+            secondsEl.textContent = seconds < 10 ? "0" + seconds : seconds;
+
+            return true;
+        }
+
+        // Jalankan pengecekan pertama saat halaman dibuka
+        const isCountdownRunning = updateCountdown();
+
+        // Jika waktu belum habis, jalankan interval penghitungan normal per 1 detik
+        if (isCountdownRunning) {
+            const timerInterval = setInterval(function() {
+                const keepGoing = updateCountdown();
+                if (!keepGoing) {
+                    clearInterval(timerInterval);
+                }
+            }, 1000);
+        }
+    </script>
 </body>
 </html>
